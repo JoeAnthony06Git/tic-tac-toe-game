@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Playfair Display', serif;
+    background: linear-gradient( #e2edff, #95e6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+small {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.game-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 8px;
+    justify-content: center;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.game-cell {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.2s ease;
+}
+
+.game-cell:hover {
+    background-color: #e0e0e0;
+}
+
+.game-cell:active {
+    background-color: #d0d0d0;
+    transform: scale(0.95);
+}
+
+#game-winner {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+#reset-button {
+    margin-top: 20px;
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #33b433cc;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#reset-button:hover {
+    background-color: #24912a;
+}
+
+#reset-button:active {
+    background-color: #1a6d1f;
+    transform: scale(0.97);
+}
+
